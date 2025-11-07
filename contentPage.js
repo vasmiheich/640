@@ -1,0 +1,1 @@
+!function(){"use strict";chrome.runtime.onMessage.addListener(((e,n,t)=>(new Promise(((n,t)=>{e?n(`Hi from contentPage! You are currently on: ${window.location.href}`):t("request is empty.")})).then((e=>t(e))).catch((e=>t(e))),!0)))}();
